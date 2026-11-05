@@ -56,25 +56,32 @@ $applet_padding: 6px;
 .applet-cornerbar {
   width: $base_margin * 1.25;
   margin: $base_margin/4 0;
-  background-color: $surface_alt;
-  box-shadow: inset 0 0 0 1px transparentize($borders_color, 0.5);
+  background-color: transparent;
   transition-property: box-shadow, background-color;
-  transition-duration: 150ms;
+  transition-duration: 200ms;
 
-  &.vertical { 
+  &.vertical {
     height: $base_margin * 1.25;
     margin: 0 $base_margin/4;
   }
 
   &-box { background: none; }
 
+  .panelLeft:dnd &,
+  .panelCenter:dnd &,
+  .panelRight:dnd & {
+    background-color: $surface_hover;
+  }
+
   &-box:hover > .applet-cornerbar {
-    background-color: $surface_alt_hover;
+    background-color: $surface_active;
+    transition-duration: 150ms;
   }
 
   &-box:focus > .applet-cornerbar {
-    background-color: $surface_alt_hover;
-    box-shadow: inset 0 0 0 1px transparentize($focus_indicator, 0.2);
+    background-color: $surface_view;
+    box-shadow: focus-ring($surface_view, $focus_indicator, 75%, 2px, 0.5px);
+    transition-duration: 150ms;
   }
 }
 
