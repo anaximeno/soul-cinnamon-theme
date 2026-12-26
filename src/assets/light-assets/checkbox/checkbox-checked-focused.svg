@@ -69,9 +69,9 @@
      borderopacity="1.0"
      inkscape:pageopacity="0.0"
      inkscape:pageshadow="2"
-     inkscape:zoom="32.000001"
-     inkscape:cx="8.1583213"
-     inkscape:cy="8.308039"
+     inkscape:zoom="32.000002"
+     inkscape:cx="6.8001576"
+     inkscape:cy="7.951922"
      inkscape:document-units="px"
      inkscape:current-layer="checkbox-checked-dark"
      showgrid="true"
@@ -80,10 +80,10 @@
      inkscape:guide-bbox="true"
      inkscape:showpageshadow="false"
      showborder="true"
-     inkscape:window-width="1152"
-     inkscape:window-height="732"
-     inkscape:window-x="230"
-     inkscape:window-y="97"
+     inkscape:window-width="1297"
+     inkscape:window-height="718"
+     inkscape:window-x="432"
+     inkscape:window-y="88"
      inkscape:window-maximized="0"
      inkscape:snap-global="true"
      inkscape:bbox-paths="true"
@@ -163,7 +163,7 @@
                    height="13"
                    width="13"
                    id="rect5147-9-1-5-7-6-7"
-                   style="color:#000000;display:inline;overflow:visible;visibility:visible;fill:#5cb068;fill-opacity:1;stroke:#cfcfcf;stroke-width:1;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker:none;enable-background:accumulate"
+                   style="color:#000000;display:inline;overflow:visible;visibility:visible;fill:#1f1f1f;fill-opacity:1;stroke:#cfcfcf;stroke-width:1;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker:none;enable-background:accumulate"
                    ry="1.8571364" />
               </g>
             </g>
@@ -220,4 +220,5 @@
       </g>
     </g>
   </g>
+  <rect id="focus-ring" x="0.5" y="0.5" width="15" height="15" rx="3" ry="3" style="fill:none;stroke:#1f1f1f;stroke-width:1" />
 </svg>

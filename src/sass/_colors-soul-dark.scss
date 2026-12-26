@@ -27,6 +27,10 @@ $destructive_bg_color: rgba(160,32,32,0.92);
 $destructive_color: #ff6060;
 
 $notification_badge_bg_color: rgba(208,138,58,0.90);
+$notification_badge_fg_color: #1a1a1a;
+
+$count_badge_bg_color: $accent_color;
+$count_badge_fg_color: #1a1a1a;
 
 $asset_path: "dark-assets";
 $common_assets: "common-assets";
@@ -34,6 +38,12 @@ $common_assets: "common-assets";
 // Derived colors
 $large_icon_color: rgba($fg_color, 0.95);
 $light_text_color: mix($fg_color, $bg_color, 85%);
+
+// Placeholder text in entries
+$hint_fg_color: transparentize($fg_color, 0.45);
+
+// Unfilled part of sliders and level bars
+$track_color: transparentize($fg_color, 0.65);
 
 $link_color: #9cd1f5;
 
@@ -48,7 +58,6 @@ $tooltip_fg_color: $fg_color;
 $tooltip_border_color: $borders_color;
 
 $osd_bg_color: rgba(24, 24, 24, 0.93);
-$osd_fg_color: $fg_color;
 
 // Workspace switcher window representation
 $workspace_window_color: lighten($fg_color, 10%);
@@ -82,7 +91,6 @@ $elevation_high:   0 0 8px $shadow_color;
 
 // Controls over wallpaper, album art, and other backdrops
 $backdrop_control_fg_color: #ffffff;
-$backdrop_control_secondary_fg_color: rgba(255, 255, 255, 0.72);
 $backdrop_control_tertiary_fg_color: rgba(255, 255, 255, 0.56);
 $backdrop_control_surface_color: rgba(255, 255, 255, 0.10);
 $backdrop_control_surface_hover_color: rgba(255, 255, 255, 0.16);

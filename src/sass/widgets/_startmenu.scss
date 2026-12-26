@@ -87,13 +87,8 @@ $appmenu_divider_color: transparentize($borders_color, 0.2);
     }
 
     .appmenu-system-button {
-      padding: $base_padding * 1.4;
       margin-top: $base_padding * 2;
-      border: 1px solid $focus_indicator;
-      border-radius: $control_pill_radius;
       background-color: $surface_alt;
-      transition-duration: 200ms;
-      transition-property: background-color, border-color, box-shadow;
 
       &-lock:hover { background-color: adjust-color-variant($surface_view, 10%); }
       &-logout:hover { background-color: adjust-color-variant($surface_view, 10%); }
@@ -111,6 +106,8 @@ $appmenu_divider_color: transparentize($borders_color, 0.2);
 
     padding: 3px $base_padding;
     margin: 0 $appmenu_small_padding;
+    // Intentional: upright labels here compete with the category and
+    // application labels next to them, italic keeps the sidebar distinct.
     font-style: italic;
 
     &:hover {
@@ -127,9 +124,12 @@ $appmenu_divider_color: transparentize($borders_color, 0.2);
   &-system-button {
     // Fallback/Main definition
     padding: $base_padding * 1.4;
+    // Intentional: these can sit beside the search entry, which is focused when
+    // the menu opens, so they share its border to look like one group.
     border: 1px solid $focus_indicator;
     border-radius: $control_pill_radius;
     background-color: $bg_color;
+    transition-duration: 200ms;
 
     &-shutdown { background-color: $destructive_bg_color; color: #fff; }
 

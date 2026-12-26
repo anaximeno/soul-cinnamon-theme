@@ -1,4 +1,3 @@
-$menuitem_border_radius: $base_border_radius;
 $menu_edge_padding: 2px;
 
 //container of the popup menu
@@ -95,7 +94,6 @@ $menu_edge_padding: 2px;
       border-radius: 0 0 $base_border_radius $base_border_radius;
     }
 
-    &:only-child,
     &:first-child:last-child {
       border-radius: $base_border_radius;
     }

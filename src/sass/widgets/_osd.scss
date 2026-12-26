@@ -31,7 +31,7 @@ $ws_dot_inactive: $ws_indicator_height / 6;
   .level {
     min-width: 160px;
     -barlevel-height: $barlevel_height;
-    -barlevel-background-color: adjust-color-variant-inverse($base_color, 10%);
+    -barlevel-background-color: $track_color;
     -barlevel-active-background-color: $fg_color;
     -barlevel-amplify-color: $warning_color;
     -barlevel-amplify-separator-width: $base_padding * 0.5;

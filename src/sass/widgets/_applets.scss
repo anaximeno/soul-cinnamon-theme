@@ -10,7 +10,6 @@ $applet_padding: 6px;
     spacing: $applet_padding;
     text-align: center;
     transition-duration: 200ms;
-    transition-property: background-color, border-color, box-shadow, color;
 
     &.vertical { padding: $applet_padding 0; }
 
@@ -57,7 +56,6 @@ $applet_padding: 6px;
   width: $base_margin * 1.25;
   margin: $base_margin/4 0;
   background-color: transparent;
-  transition-property: box-shadow, background-color;
   transition-duration: 200ms;
 
   &.vertical {
@@ -101,7 +99,6 @@ $applet_padding: 6px;
     padding: 0 2px;
     border-radius: $base_border_radius / 2;
     transition-duration: 150ms;
-    transition-property: background-color, border-color, box-shadow;
 
     &:hover { background-color: $surface_hover; }
     &:focus {
@@ -185,7 +182,7 @@ $applet_padding: 6px;
   .slider {
     height: $base_padding;
     -slider-height: $base_padding;
-    -slider-background-color: adjust-color-variant-inverse($base_color, 10%);
+    -slider-background-color: $track_color;
     -slider-active-background-color: $fg_color;
     -slider-border-color: transparent;
     -slider-active-border-color: transparent;
@@ -223,7 +220,6 @@ $applet_padding: 6px;
   background-color: transparent;
   color: $fg_color;
   transition-duration: 150ms;
-  transition-property: background-color, box-shadow, color;
 
   &.vertical { height: 2em; }
 

@@ -23,7 +23,6 @@
     border-radius: $base_border_radius;
     border: 1px solid transparent;
     transition-duration: 200ms;
-    transition-property: background-color, border-color, box-shadow;
 
     &:hover {
       background-color: $surface_active;
@@ -64,14 +63,13 @@
     color: $fg_color;
     border-radius: $base_border_radius;
     border: 1px solid transparent;
-    background-image: url("#{$common_assets}/misc/calendar-arrow-left.svg");
+    background-image: url("#{$asset_path}/calendar/arrow-left.svg");
     transition-duration: 200ms;
-    transition-property: background-image, background-color, border-color, box-shadow;
 
     &:hover {
       background-color: $surface_hover;
       border-color: $borders_color;
-      background-image: url("#{$common_assets}/misc/calendar-arrow-left-hover.svg");
+      background-image: url("#{$asset_path}/calendar/arrow-left-hover.svg");
       transition-duration: 150ms;
     }
 
@@ -94,14 +92,13 @@
     color: $fg_color;
     border-radius: $base_border_radius;
     border: 1px solid transparent;
-    background-image: url("#{$common_assets}/misc/calendar-arrow-right.svg");
+    background-image: url("#{$asset_path}/calendar/arrow-right.svg");
     transition-duration: 200ms;
-    transition-property: background-image, background-color, border-color, box-shadow;
 
     &:hover {
       background-color: $surface_hover;
       border-color: $borders_color;
-      background-image: url("#{$common_assets}/misc/calendar-arrow-right-hover.svg");
+      background-image: url("#{$asset_path}/calendar/arrow-right-hover.svg");
       transition-duration: 150ms;
     }
 
@@ -137,7 +134,6 @@
     color: $insensitive_fg_color;
     border: 1px solid transparent;
     transition-duration: 200ms;
-    transition-property: background-color, border-color;
 
     &:hover {
       background-color: $surface_hover;
@@ -248,7 +244,6 @@
     border-radius: $base_border_radius / 2;
     border: 1px solid transparent;
     transition-duration: 150ms;
-    transition-property: background-color, border-color, box-shadow;
 
     &:hover {
       background-color: adjust-color-variant-inverse($bg_color, 5%);

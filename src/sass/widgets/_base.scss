@@ -63,9 +63,7 @@
 .ripple-box {
   width: 104px;
   height: 104px;
-  background-image: url("corner-ripple.png");
-
-  &:rtl { background-image: url("corner-ripple.png"); }
+  background-image: url("#{$common_assets}/misc/corner-ripple.svg");
 }
 
 StScrollView {

@@ -48,8 +48,8 @@
      inkscape:pageopacity="0.0"
      inkscape:pageshadow="2"
      inkscape:zoom="22.627418"
-     inkscape:cx="6.9977696"
-     inkscape:cy="7.1645903"
+     inkscape:cx="6.5429011"
+     inkscape:cy="7.7398568"
      inkscape:document-units="px"
      inkscape:current-layer="layer1"
      showgrid="true"
@@ -58,10 +58,10 @@
      inkscape:guide-bbox="true"
      inkscape:showpageshadow="false"
      showborder="true"
-     inkscape:window-width="1006"
-     inkscape:window-height="723"
-     inkscape:window-x="358"
-     inkscape:window-y="25"
+     inkscape:window-width="1351"
+     inkscape:window-height="761"
+     inkscape:window-x="210"
+     inkscape:window-y="117"
      inkscape:window-maximized="0"
      inkscape:bbox-paths="true"
      inkscape:bbox-nodes="true"
@@ -130,14 +130,14 @@
             <g
                id="g5400-6-68">
               <rect
-                 rx="1.8571391"
-                 y="31.8622"
-                 x="18.5"
+                 rx="1.8571389"
+                 y="31.897903"
+                 x="18.464298"
                  height="13"
                  width="13"
                  id="rect5147-9-1-5-7-6-7-4"
-                 style="color:#000000;display:inline;overflow:visible;visibility:visible;fill:#5cb068;fill-opacity:1;stroke:#1a1a1a;stroke-width:1;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker:none;enable-background:accumulate"
-                 ry="1.8571364" />
+                 style="color:#000000;display:inline;overflow:visible;visibility:visible;fill:#c4c4c4;fill-opacity:1;stroke:#1a1a1a;stroke-width:1;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker:none;enable-background:accumulate"
+                 ry="1.8571361" />
             </g>
           </g>
         </g>
@@ -192,4 +192,5 @@
       </g>
     </g>
   </g>
+  <rect id="focus-ring" x="0.5" y="0.5" width="15" height="15" rx="3" ry="3" style="fill:none;stroke:#f2f2f2;stroke-width:1" />
 </svg>

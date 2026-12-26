@@ -19,7 +19,6 @@
     border-radius: $base_border_radius;
     background-color: transparent;
     transition-duration: 200ms;
-    transition-property: background-color, border-color, box-shadow;
 
     // this doesn't ever seem to get used
     &:outlined { border-color: $accent_color; }

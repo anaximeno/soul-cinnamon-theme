@@ -56,7 +56,7 @@ $check_width: 20px;
     height: $check_height;
     background-image: url("#{$asset_path}/checkbox/radio-unchecked.svg");
   }
-  &:focus StBin { background-image: url("#{$asset_path}/checkbox/radio-unchecked.svg"); }
+  &:focus StBin { background-image: url("#{$asset_path}/checkbox/radio-unchecked-focused.svg"); }
   &:checked StBin { background-image: url("#{$asset_path}/checkbox/radio-checked.svg"); }
-  &:focus:checked StBin { background-image: url("#{$asset_path}/checkbox/radio-checked.svg"); }
+  &:focus:checked StBin { background-image: url("#{$asset_path}/checkbox/radio-checked-focused.svg"); }
 }

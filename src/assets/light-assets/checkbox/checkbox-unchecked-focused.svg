@@ -47,9 +47,9 @@
      borderopacity="1.0"
      inkscape:pageopacity="0.0"
      inkscape:pageshadow="2"
-     inkscape:zoom="11.313709"
-     inkscape:cx="-7.6647208"
-     inkscape:cy="-1.1201818"
+     inkscape:zoom="32.000001"
+     inkscape:cx="0.74241001"
+     inkscape:cy="6.0231769"
      inkscape:document-units="px"
      inkscape:current-layer="layer1"
      showgrid="true"
@@ -94,7 +94,7 @@
     <g
        transform="translate(-17,1036)"
        style="display:inline;opacity:1"
-       id="checkbox-unchecked-9"
+       id="checkbox-unchecked-7"
        inkscape:label="#g22047">
       <g
          inkscape:label="#g21853"
@@ -126,7 +126,7 @@
              id="g5400-2">
             <rect
                ry="2"
-               style="color:#000000;display:inline;overflow:visible;visibility:visible;fill:#ffffff;fill-opacity:1;stroke:#5cb068;stroke-width:1;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker:none;enable-background:accumulate"
+               style="color:#000000;display:inline;overflow:visible;visibility:visible;fill:#ffffff;fill-opacity:1;stroke:#cfcfcf;stroke-width:1;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker:none;enable-background:accumulate"
                id="rect5147-9-1-5-7-6-3"
                width="13"
                height="12.999997"
@@ -138,4 +138,5 @@
       </g>
     </g>
   </g>
+  <rect id="focus-ring" x="0.5" y="0.5" width="15" height="15" rx="3" ry="3" style="fill:none;stroke:#1f1f1f;stroke-width:1" />
 </svg>

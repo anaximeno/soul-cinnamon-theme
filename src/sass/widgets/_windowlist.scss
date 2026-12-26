@@ -12,7 +12,6 @@
     padding: 0 $comfortable_padding/2;
     color: transparentize($fg_color, 0.15);
     transition-duration: 200ms;
-    transition-property: background-color, border-color, color;
 
     &.top {
       border-bottom-width: $windowlist_border_width;
@@ -71,7 +70,6 @@
       spacing: 6px;
       border-radius: 0;
       transition-duration: 150ms;
-      transition-property: background-color, border-color;
 
       &:first-child { border-radius: $base_border_radius 0 0 $base_border_radius; }
       &:last-child { border-radius: 0 $base_border_radius $base_border_radius 0; }
@@ -87,7 +85,6 @@
         background-color: $surface_view;
         border: 1px solid $borders_color;
 
-        &:only-child,
         &:first-child:last-child { border-radius: $base_border_radius; }
         &:first-child { border-radius: $base_border_radius 0 0 $base_border_radius; }
         &:last-child { border-radius: 0 $base_border_radius $base_border_radius 0; }
@@ -109,15 +106,15 @@
 
   &-badge {
     border-radius: 99px;
-    background-color: $accent_color;
-    color: white;
+    background-color: $count_badge_bg_color;
+    color: $count_badge_fg_color;
     margin: 0;
   }
 
   &-notifications-badge {
     border-radius: 99px;
     background-color: $notification_badge_bg_color;
-    color: white;
+    color: $notification_badge_fg_color;
   }
 
   &-notifications-badge-label {
@@ -201,7 +198,7 @@
       border-top-width: $windowlist_border_width;
     }
 
-    &.right {
+    &.left {
       padding-left: 0;
       padding-right: 0;
       border-right-width: $windowlist_border_width;
@@ -212,7 +209,7 @@
       }
     }
 
-    &.left {
+    &.right {
       padding-left: 0;
       padding-right: 0;
       border-left-width: $windowlist_border_width;
