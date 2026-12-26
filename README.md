@@ -18,7 +18,8 @@ Also the main source of truth regarding the most important theme components shou
 
 - `src/sass`: SASS source files.
 - `src/assets`: Image assets (SVGs).
-- `src/templates`: JSON templates for metadata.
+- `src/templates`: Theme metadata and thumbnails.
+- `scripts`: Build checks.
 - `dist`: Compiled theme output.
 
 ## Compiling
@@ -49,13 +50,19 @@ make light
 
 ## Testing
 
+To build both variants and verify that every asset used in the styles exists, and that no unused asset is shipped:
+
+```bash
+make check
+```
+
 After compiling you can test the theme by moving the produced artifacts in the `dist/` folder to the `~/.themes/` folder in your system:
 
 ```bash
 cp -r dist/* ~/.themes
 ```
 
-Or using the Makefile instruction:
+Or using the Makefile instruction, which also runs the check above:
 
 ```bash
 make install

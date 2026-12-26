@@ -5,8 +5,6 @@ Comment=A Cinnamon theme with focus on consistency, adaptiveness, efficiency, an
 Encoding=UTF-8
 
 [X-GNOME-Metatheme]
-GtkTheme=Soul-Light
-MetacityTheme=Soul-Light
 IconTheme=Mint-Y
 CursorTheme=X-Cursor-Pro-Light
 ButtonLayout=:minimize,maximize,close
