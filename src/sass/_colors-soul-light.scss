@@ -42,8 +42,9 @@ $light_text_color: mix($fg_color, $bg_color, 75%);
 // Placeholder text in entries
 $hint_fg_color: transparentize($fg_color, 0.35);
 
-// Unfilled part of sliders and level bars
-$track_color: transparentize($fg_color, 0.55);
+// Unfilled part of sliders and level bars. Opaque, so that it looks the same
+// however many times Cinnamon paints it over itself
+$track_color: #949494;
 
 $link_color: #125894;
 
